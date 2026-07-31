@@ -1,0 +1,180 @@
+.p1{
+    font-size: 15px;
+    color: hsl(211, 10%, 45%);
+}
+
+.shvili1{
+    display: flex;
+    gap: 15px;
+}
+body{
+    background-color: hsl(239, 57%, 85%);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+.p2{
+    color: hsl(238, 40%, 52%);
+    margin-left: 240px;
+}
+.p3{
+    font-style: bolder;
+}
+.shvili1 img{
+    width: 50px;
+    height: 50px;
+}
+.deda{
+    background-color: white;
+    height: 16vh;
+    width: 620px;
+    padding: 11px;
+    border-radius: 5px;
+    border: none;
+}
+.p4{
+    color: hsl(211, 10%, 45%);
+    font-size: 16px;
+}
+.shvili3{
+    display: flex;
+    gap: 15px
+}
+.p5{
+    font-style: bolder;
+}
+.p6{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.p7{
+    color: hsl(238, 40%, 52%);
+    margin-left: 240px;
+}
+.deda2{
+    background-color: white;
+    height: 16vh;
+    width: 620px;
+    padding: 11px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
+.shvili3 img{
+    width: 50px;
+    height: 50px;
+}
+.p8{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.deda3{
+    background-color: white;
+    height: 16vh;
+    width: 620px;
+    padding: 11px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
+.shvili5 img{
+    width: 50px;
+    height: 50px;
+}
+.p9{
+    font-style: bolder;
+}
+.p10{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.p11{
+    color: hsl(238, 40%, 52%);
+    margin-left: 240px;
+}
+.p12{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.shvili5{
+    display: flex;
+    gap: 15px;
+}
+.span1{
+    color: hsl(238, 40%, 52%);
+    word-spacing: 31245px;
+}
+.shvili6{
+    display: flex;
+    gap: 15px;
+}
+
+.deda4{
+    background-color: white;
+    height: 16vh;
+    width: 620px;
+    padding: 11px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+    align-items: center;
+}
+.p13{
+    font-weight: bolder;
+}
+.p15{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.p17{
+    color: hsl(238, 40%, 52%);
+    margin-left: 148px;
+}
+.p14{
+    color: hsl(238, 40%, 52%);
+}
+
+.p16{
+    color: hsl(358, 79%, 66%);
+}
+.p18{
+    color: hsl(211, 10%, 45%);
+    font-size: 15px;
+}
+.span2{
+    color: hsl(238, 40%, 52%);
+}
+.shvili7{
+    display: flex;
+    margin-top: 20px;
+}
+.shvili7 img{
+    width: 35px;
+    height: 35px;
+}
+.btn1{
+    background-color: white;
+    color: hsl(211, 10%, 45%);
+    border: none;
+    margin-left: 69px;
+}
+.btn2{
+    margin-left: 340px;
+    color: white;
+    background-color: hsl(238, 40%, 52%);
+    height: 35px;
+    width: 83px;
+    border: none;
+    border-radius: 7px;
+}
+.bebo{
+    background-color: white;
+    height: 90vh;
+    width: 670px;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    border: none;
+}
